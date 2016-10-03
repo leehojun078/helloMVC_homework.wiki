@@ -1,0 +1,3 @@
+ 주어진 과제는 servlet과 jsp, 그리고 MVC 설계패턴을 이용해서 간단한 쇼핑 웹페이지를 개발하는 것입니다. 이 웹프로그램에는 회원가입과 로그인 기능이 있습니다. MVC의 구성 요소인 model, view, controller를 생성합니다.
+ model 패키지안에 Customer는 사용자의 데이터를 주고받고 정보가 포함되어 있으며 lombok을 사용하여 지저분한 getter, setter메소드가 아닌 에노테이션을 사용하여 최대한 간결하게 코드를 구성하였습니다.  
+ view 폴더에는 jsp파일들을 생성합니다. 초기에 loginform.jsp는 로그인을 시도할 때 id와 password를 입력하게 하는 기능을 제공합니다. 그리고 registerform은 회원가입을 하는 기능을 제공합니다.registerform.jsp는 성별을 구별하는 기능을 제공하고, 회원가입이 성공적으로 완료됬을 시 registersuccess.jsp화면을 나타냅니다. 그 후 만약 사용자가 잘못 로그인 했을 시 loginfail.jsp 화면을, 정상적으로 로그인 했을 시 success.jsp화면을 나타냅니다. controller패키지의 home.java는 get메소드로 사용자의 데이터를 입력받고 회원가입이 정상적으로 처리되면 registersuccess.jsp화면을 나타냅니다.
